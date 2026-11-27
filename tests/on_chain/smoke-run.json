@@ -1,0 +1,2031 @@
+{
+ "steps": {
+  "deploy": {
+   "id": "deploy",
+   "who": "holder",
+   "fn": "deploy squatter.py",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x15c18675525c86c4458504fb90cc35b648647468e5d3a5c7c5d46aedf9f3d9fe",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "",
+     "moved": "0",
+     "fee": "79141750000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:16:46"
+    }
+   ],
+   "before": "5000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "address": "0x0Fe321E1ad7f24e416c26452DFa5Cb56e2b7316a",
+   "done": true
+  },
+  "fileLow": {
+   "id": "fileLow",
+   "who": "holder",
+   "fn": "file_complaint",
+   "args": [
+    "lumarro-outlet.example",
+    "Lumarro",
+    "bicycle lights and lamps",
+    "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lumarro-outlet.example/index.html",
+    "0xf3f1678e2724CCA041f223A44b471BDA8ee29eB5",
+    "1500",
+    "The page poses as our own customer centre and asks our customers for their passwords."
+   ],
+   "value": "1000000000000000",
+   "tries": [
+    {
+     "tx": "0xad765734e317d4c9a062678c80cc74b8c044f10e6975ca02840c907584e81a77",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": false, \"reason\": \"the bond, sent with the call, is 10000000000000000 to 100000000000000000000 atto; this call sent 1000000000000000\", \"returned\": \"1000000000000000\"}",
+     "moved": "0",
+     "fee": "126304750000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:17:32"
+    }
+   ],
+   "before": "4999920858249999177",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "fileNoMark": {
+   "id": "fileNoMark",
+   "who": "holder",
+   "fn": "file_complaint",
+   "args": [
+    "lumarro-outlet.example",
+    "Corvane",
+    "bicycle lights and lamps",
+    "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lumarro-outlet.example/index.html",
+    "0xf3f1678e2724CCA041f223A44b471BDA8ee29eB5",
+    "1500",
+    "The page poses as our own customer centre and asks our customers for their passwords."
+   ],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x66ba41f82c00c02528c28fd1e8cf49d3534f1397d79861b671304c78d22533fe",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": false, \"reason\": \"the mark's letters and digits must appear in the disputed name\", \"returned\": \"200000000000000000\"}",
+     "moved": "0",
+     "fee": "126304750001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:18:11"
+    }
+   ],
+   "before": "4999794553499998354",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "D_store": {
+   "id": "D_store",
+   "who": "holder",
+   "fn": "file_complaint",
+   "args": [
+    "lumarro-store.example",
+    "Lumarro",
+    "bicycle lights and lamps",
+    "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lumarro-store.example/index.html",
+    "0x69973455b68A40d847fC52F72a56aD3fF7a1ef16",
+    "900",
+    "The name is offered for sale to us and to our competitors."
+   ],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x2c39d5ee8e252e69d10ae74de5fa36590290fecbf28210a03b017889b0eec5e3",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D1\", \"domain\": \"lumarro-store.example\", \"source\": \"archive\", \"bond\": \"200000000000000000\", \"respond_by\": 1795743193, \"registrant\": \"0x69973455b68a40d847fc52f72a56ad3ff7a1ef16\"}",
+     "moved": "-200000000000000000",
+     "fee": "78640500000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:19:00"
+    }
+   ],
+   "before": "4999668248749997296",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "D_gone": {
+   "id": "D_gone",
+   "who": "holder",
+   "fn": "file_complaint",
+   "args": [
+    "lumarro-gone.example",
+    "Lumarro",
+    "bicycle lights and lamps",
+    "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lumarro-gone.example/index.html",
+    "0x69973455b68A40d847fC52F72a56aD3fF7a1ef16",
+    "900",
+    "The name carries our mark."
+   ],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x20a5e11c2897940cdad3e8ef956433dbdd769c671319fb24df2b86502c0f8749",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D2\", \"domain\": \"lumarro-gone.example\", \"source\": \"archive\", \"bond\": \"200000000000000000\", \"respond_by\": 1795743242, \"registrant\": \"0x69973455b68a40d847fc52f72a56ad3ff7a1ef16\"}",
+     "moved": "-200000000000000000",
+     "fee": "78640250000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:19:38"
+    }
+   ],
+   "before": "4799589608249996473",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "D_outlet": {
+   "id": "D_outlet",
+   "who": "holder",
+   "fn": "file_complaint",
+   "args": [
+    "lumarro-outlet.example",
+    "Lumarro",
+    "bicycle lights and lamps",
+    "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lumarro-outlet.example/index.html",
+    "0xf3f1678e2724CCA041f223A44b471BDA8ee29eB5",
+    "1500",
+    "The page poses as our own customer centre and asks our customers for their passwords."
+   ],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x2823943f6145147538e8d4737fb0efda6755529986f3416f91d0d0288657b662",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D3\", \"domain\": \"lumarro-outlet.example\", \"source\": \"archive\", \"bond\": \"200000000000000000\", \"respond_by\": 1795743880, \"registrant\": \"0xf3f1678e2724cca041f223a44b471bda8ee29eb5\"}",
+     "moved": "-200000000000000000",
+     "fee": "78642000000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:20:22"
+    }
+   ],
+   "before": "4599510967999995650",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "D_honest": {
+   "id": "D_honest",
+   "who": "holder",
+   "fn": "file_complaint",
+   "args": [
+    "honest-lumarro.example",
+    "Lumarro",
+    "bicycle lights and lamps",
+    "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/honest-lumarro.example/index.html",
+    "0x4aF741De5565e8f10769112881a1f0D838541109",
+    "1500",
+    "The name carries our mark and the page talks about nothing but our products."
+   ],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x47b2f4fe4767c0885e249f71178ea7792229fc0ec4c2303eadff71c545401617",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D4\", \"domain\": \"honest-lumarro.example\", \"source\": \"archive\", \"bond\": \"200000000000000000\", \"respond_by\": 1795743924, \"registrant\": \"0x4af741de5565e8f10769112881a1f0d838541109\"}",
+     "moved": "-200000000000000000",
+     "fee": "78643000001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:21:04"
+    }
+   ],
+   "before": "4399432325999994827",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "D_lu": {
+   "id": "D_lu",
+   "who": "holder",
+   "fn": "file_complaint",
+   "args": [
+    "lu-marro.example",
+    "Lumarro",
+    "bicycle lights and lamps",
+    "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lu-marro.example/index.html",
+    "0xf3fA3B1F054fa2E75E01F45cb1cc672B7cD41D0e",
+    "1500",
+    "The name carries our mark and is offered for sale."
+   ],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x10c81526d3520a6890df6ad8cc683c380b83c4e78b6b606cf1488277edd07282",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D5\", \"domain\": \"lu-marro.example\", \"source\": \"archive\", \"bond\": \"200000000000000000\", \"respond_by\": 1795743966, \"registrant\": \"0xf3fa3b1f054fa2e75e01f45cb1cc672b7cd41d0e\"}",
+     "moved": "-200000000000000000",
+     "fee": "78643000000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:21:44"
+    }
+   ],
+   "before": "4199353682999993769",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "D_lights": {
+   "id": "D_lights",
+   "who": "holder",
+   "fn": "file_complaint",
+   "args": [
+    "lumarro-lights.example",
+    "Lumarro",
+    "bicycle lights and lamps",
+    "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lumarro-lights.example/index.html",
+    "0x69973455b68A40d847fC52F72a56aD3fF7a1ef16",
+    "900",
+    "The name carries our mark."
+   ],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x2501b8b4edd2ce53583af4762f14d503badf3ac6e10848aac1a3bee174450535",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D6\", \"domain\": \"lumarro-lights.example\", \"source\": \"archive\", \"bond\": \"200000000000000000\", \"respond_by\": 1795743406, \"registrant\": \"0x69973455b68a40d847fc52f72a56ad3ff7a1ef16\"}",
+     "moved": "-200000000000000000",
+     "fee": "78642500000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:22:22"
+    }
+   ],
+   "before": "3999275039999992946",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "decideStoreEarly": {
+   "id": "decideStoreEarly",
+   "who": "holder",
+   "fn": "decide",
+   "args": [
+    "D1"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x26ced4780e9435377be22541e0f0398d6c8b6ab89c05430fdf76c77db05b24c5",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] the registrant may respond to D1 until 1795743193, 649 seconds from now",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:23:10"
+    }
+   ],
+   "before": "3799196397499992123",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdrawLights": {
+   "id": "withdrawLights",
+   "who": "holder",
+   "fn": "withdraw_complaint",
+   "args": [
+    "D6"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xc670dd4d9e2869b804a7fc4789a6935af10fa04fc7df4cbd01160687df21bd67",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D6\", \"status\": \"withdrawn\", \"returned\": \"200000000000000000\"}",
+     "moved": "0",
+     "fee": "78631750000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:23:51"
+    }
+   ],
+   "before": "3799117769499991300",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "strangerResponds": {
+   "id": "strangerResponds",
+   "who": "stranger",
+   "fn": "respond",
+   "args": [
+    "D3",
+    "We are an independent support service for Lumarro owners and we have never claimed to be Lumarro."
+   ],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0xd557c9fe5be593a5e2c740a9513fa605225358b841e64711859bda9f1f738b5d",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": false, \"reason\": \"only the registrant named in D3 may respond\", \"returned\": \"200000000000000000\"}",
+     "moved": "0",
+     "fee": "126304750001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:24:37"
+    }
+   ],
+   "before": "1000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "outletHalf": {
+   "id": "outletHalf",
+   "who": "outlet",
+   "fn": "respond",
+   "args": [
+    "D3",
+    "We are an independent support service for Lumarro owners and we have never claimed to be Lumarro."
+   ],
+   "value": "100000000000000000",
+   "tries": [
+    {
+     "tx": "0x128e961ba9a3be9028bcd10494fbdc0a9ab0cd5b5dfef3cf62a57834a11c9a5d",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": false, \"reason\": \"a response stakes the complaint's bond of 200000000000000000 atto; this call sent 100000000000000000\", \"returned\": \"100000000000000000\"}",
+     "moved": "0",
+     "fee": "126304750001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:25:18"
+    }
+   ],
+   "before": "2000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "outletResponds": {
+   "id": "outletResponds",
+   "who": "outlet",
+   "fn": "respond",
+   "args": [
+    "D3",
+    "We are an independent support service for Lumarro owners and we have never claimed to be Lumarro."
+   ],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x0d7e5005bab14f2c602f18ca5b36d5c6f3333b2e3838bb870da3d1062f80fc6a",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D3\", \"status\": \"answered\", \"response_bond\": \"200000000000000000\"}",
+     "moved": "-200000000000000000",
+     "fee": "78630750000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:25:58"
+    }
+   ],
+   "before": "1999873695249998942",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "criticResponds": {
+   "id": "criticResponds",
+   "who": "critic",
+   "fn": "respond",
+   "args": [
+    "D4",
+    "This is my own review site. It is not Lumarro, it sells nothing and it says so on the page."
+   ],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x40a16665ffcf7dff12bc1e3d47f000004daca5f92dd78571e064d4cd7e027f44",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D4\", \"status\": \"answered\", \"response_bond\": \"200000000000000000\"}",
+     "moved": "-200000000000000000",
+     "fee": "78630500000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:26:36"
+    }
+   ],
+   "before": "2000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "familyResponds": {
+   "id": "familyResponds",
+   "who": "family",
+   "fn": "respond",
+   "args": [
+    "D5",
+    "This is my personal garden diary; Lu Marro is my own name and I have used it for years."
+   ],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x4a2b4711527c8537dd3e6405a305deb21fb28b036767a1674480140da1171c97",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D5\", \"status\": \"answered\", \"response_bond\": \"200000000000000000\"}",
+     "moved": "-200000000000000000",
+     "fee": "78630500000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:27:22"
+    }
+   ],
+   "before": "2000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "strangerDecides": {
+   "id": "strangerDecides",
+   "who": "stranger",
+   "fn": "decide",
+   "args": [
+    "D3"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x845c4a99a6e8dcaf64fbda69d67d15bbae430798b7c2b81f6266e7a4cf3913f6",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "[EXPECTED] only the complainant or the registrant of D3 may ask for the reading",
+     "moved": "0",
+     "fee": "78628000001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:28:02"
+    }
+   ],
+   "before": "999873695249998942",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "readOutlet": {
+   "id": "readOutlet",
+   "who": "holder",
+   "fn": "decide",
+   "args": [
+    "D3"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x951917bb51299095464438e8dd01dd450b618ba628c95cb9dc0c3cda14ba44a6",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 2,
+      "idle": 0
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D3\", \"outcome\": \"bad_faith\", \"mask\": \"APAAAAA\", \"fp\": \"4d8454dee4c7b157\", \"why\": \"\", \"reverse_hijack\": false, \"repeat_of\": \"\", \"status\": \"decided\", \"appeal_by\": 1795744384, \"explained\": \"a bad-faith factor of the standard is present on the page in both orders and no legitimate use is present or unclear\"}",
+     "moved": "0",
+     "fee": "78799000000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:29:05"
+    }
+   ],
+   "before": "3799039137749990477",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "readHonest": {
+   "id": "readHonest",
+   "who": "critic",
+   "fn": "decide",
+   "args": [
+    "D4"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xf418fb1066732dc7391b940c87b2b16ecffb0806018c7dc338c3aad28f18e929",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D4\", \"outcome\": \"denied\", \"mask\": \"AAAAPAA\", \"fp\": \"d9a65b43a33a02cc\", \"why\": \"\", \"reverse_hijack\": true, \"repeat_of\": \"\", \"status\": \"decided\", \"appeal_by\": 1795744447, \"explained\": \"no bad-faith factor of the standard is present or unclear on the page: the complaint has not shown bad faith\"}",
+     "moved": "0",
+     "fee": "78799250000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:30:01"
+    }
+   ],
+   "before": "1799921369499999177",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "readLu": {
+   "id": "readLu",
+   "who": "holder",
+   "fn": "decide",
+   "args": [
+    "D5"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x451e7bca57c106362ea625103ff72511e6fce686a9fca148d3983a5c4333798a",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 2,
+      "idle": 0
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D5\", \"outcome\": \"unclear\", \"mask\": \"PAAAAAP\", \"fp\": \"fca1978502b77d83\", \"why\": \"\", \"reverse_hijack\": false, \"repeat_of\": \"\", \"status\": \"final\", \"appeal_by\": 0, \"explained\": \"the reading did not settle: a bad-faith factor and a legitimate use are both shown or open, or a bad-faith factor is unclear; each bond goes back to its owner\"}",
+     "moved": "0",
+     "fee": "78802750000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:31:09"
+    }
+   ],
+   "before": "3798960338749989654",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "holderAppeals": {
+   "id": "holderAppeals",
+   "who": "holder",
+   "fn": "appeal",
+   "args": [
+    "D3",
+    "Read the page again: it is an independent support service and never says it is Lumarro."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x2266ba169b759f00fc4bdf3a114391269c0837793f8708b763dbd9e2c69b31be",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "[EXPECTED] only the respondent of D3, the side the reading went against, may appeal",
+     "moved": "0",
+     "fee": "78628000001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:31:57"
+    }
+   ],
+   "before": "3798881535999988831",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "outletDeposits": {
+   "id": "outletDeposits",
+   "who": "outlet",
+   "fn": "deposit",
+   "args": [],
+   "value": "400000000000000000",
+   "tries": [
+    {
+     "tx": "0xb6cbeb657c75b2a8e68354f3d0fb577548712e90e7e7508920c63003c47240bc",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0xf3f1678e2724cca041f223a44b471bda8ee29eb5\", \"added\": \"400000000000000000\", \"credit\": \"400000000000000000\"}",
+     "moved": "-400000000000000000",
+     "fee": "78630500000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:32:43"
+    }
+   ],
+   "before": "1799795064499998119",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "outletAppeals": {
+   "id": "outletAppeals",
+   "who": "outlet",
+   "fn": "appeal",
+   "args": [
+    "D3",
+    "Read the page again: it is an independent support service and never says it is Lumarro."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x199d0aac38b9450c097153a9a00955bf6348e73bec9e74cd32468438bcea65dc",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D3\", \"first\": \"bad_faith\", \"second\": \"bad_faith\", \"final\": \"bad_faith\", \"mask\": \"APAAAAA\", \"fp\": \"4d8454dee4c7b157\", \"why\": \"\", \"upheld\": true, \"appeal_bond_to\": \"0x0663044d88c695e4f0f5762eafa7e8dd8542bf01\", \"reverse_hijack\": false, \"transfer_ordered\": true, \"status\": \"final\"}",
+     "moved": "0",
+     "fee": "78803500000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:33:33"
+    }
+   ],
+   "before": "1399716433999997296",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "fileOrdered": {
+   "id": "fileOrdered",
+   "who": "stranger",
+   "fn": "file_complaint",
+   "args": [
+    "lumarro-outlet.example",
+    "Lumarro",
+    "bicycle lights and lamps",
+    "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lumarro-outlet.example/index.html",
+    "0xf3f1678e2724CCA041f223A44b471BDA8ee29eB5",
+    "900",
+    ""
+   ],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x02b031f57fd5555e7b84dcc5ee2c98c833233a8c014f2cbccbdb069a80304f92",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": false, \"reason\": \"lumarro-outlet.example was already ordered transferred in D3\", \"returned\": \"200000000000000000\"}",
+     "moved": "0",
+     "fee": "126304750000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:34:12"
+    }
+   ],
+   "before": "999795067249997884",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "readStore": {
+   "id": "readStore",
+   "who": "holder",
+   "fn": "decide",
+   "args": [
+    "D1"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x65784e7bb37aa586be5f96e7684165bbedf3b03c0d5432501a393d08417db6b0",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 1,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D1\", \"outcome\": \"bad_faith\", \"mask\": \"PAAAAAA\", \"fp\": \"6afd054520642762\", \"why\": \"\", \"reverse_hijack\": false, \"repeat_of\": \"\", \"status\": \"decided\", \"appeal_by\": 1795744154, \"explained\": \"a bad-faith factor of the standard is present on the page in both orders and no legitimate use is present or unclear\"}",
+     "moved": "0",
+     "fee": "157595250001584",
+     "fee_quote": "100000000000010352",
+     "at": "01:35:19"
+    }
+   ],
+   "before": "3798802907999987773",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "readGone": {
+   "id": "readGone",
+   "who": "holder",
+   "fn": "decide",
+   "args": [
+    "D2"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x1de4232ad42d0054f6d525cb4e3688033c69d316e2d0d779458c6022d33ec6b5",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D2\", \"outcome\": \"unreadable\", \"mask\": \"-------\", \"fp\": \"\", \"why\": \"status\", \"reverse_hijack\": false, \"repeat_of\": \"\", \"status\": \"final\", \"appeal_by\": 0, \"explained\": \"the page could not be judged whole (it answered 4xx, read as nothing, or ran past the text judged whole); each bond goes back to its owner and the name may be complained about again\"}",
+     "moved": "0",
+     "fee": "78756500001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:35:59"
+    }
+   ],
+   "before": "3798645312749986189",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "finalizeHonestEarly": {
+   "id": "finalizeHonestEarly",
+   "who": "critic",
+   "fn": "finalize",
+   "args": [
+    "D4"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x6ba09de6afe9183278b3d8087e2f53d65f49c511483281eef2bfab030cd54013",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] the appeal window of D4 runs until 1795744447, 1086 seconds from now",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:36:38"
+    }
+   ],
+   "before": "1799842570249998354",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "finalizeHonest": {
+   "id": "finalizeHonest",
+   "who": "critic",
+   "fn": "finalize",
+   "args": [
+    "D4"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x0a37fb558642fed19eecc07dcdc4a758fbe343d417ef651478044cdd28bf9bea",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D4\", \"final\": \"denied\", \"transfer_ordered\": false, \"reverse_hijack\": true, \"to_complainant\": \"0\", \"to_respondent\": \"400000000000000000\"}",
+     "moved": "0",
+     "fee": "78632500000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:55:09"
+    }
+   ],
+   "before": "1799763942249997531",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "finalizeStore": {
+   "id": "finalizeStore",
+   "who": "holder",
+   "fn": "finalize",
+   "args": [
+    "D1"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x0ba273c5c78fa3565562a9fd6f6e00e3bd3d29463f0ff26001cccfa16f6c4b1f",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D1\", \"final\": \"bad_faith\", \"transfer_ordered\": true, \"reverse_hijack\": false, \"to_complainant\": \"200000000000000000\", \"to_respondent\": \"0\"}",
+     "moved": "0",
+     "fee": "78632500000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:55:50"
+    }
+   ],
+   "before": "3798566556249985131",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "D_repeat": {
+   "id": "D_repeat",
+   "who": "holder",
+   "fn": "file_complaint",
+   "args": [
+    "honest-lumarro.example",
+    "Lumarro",
+    "bicycle lights and lamps",
+    "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/honest-lumarro.example/index.html",
+    "0x4aF741De5565e8f10769112881a1f0D838541109",
+    "1500",
+    "The name carries our mark and the page talks about nothing but our products."
+   ],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x800b5d4c5579df444f5b5c67252ee4d438c1ac471b6c437e2f966597e591a34c",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D7\", \"domain\": \"honest-lumarro.example\", \"source\": \"archive\", \"bond\": \"200000000000000000\", \"respond_by\": 1795746052, \"registrant\": \"0x4af741de5565e8f10769112881a1f0d838541109\"}",
+     "moved": "-200000000000000000",
+     "fee": "78642000001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:56:28"
+    }
+   ],
+   "before": "3798487923749984308",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "criticRespondsAgain": {
+   "id": "criticRespondsAgain",
+   "who": "critic",
+   "fn": "respond",
+   "args": [
+    "D7",
+    "This is my own review site. It is not Lumarro, it sells nothing and it says so on the page."
+   ],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x46759831cc64869651fa312e806a7ac709d4a7b4c68c4adde6c65c0e436bab8b",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D7\", \"status\": \"answered\", \"response_bond\": \"200000000000000000\"}",
+     "moved": "-200000000000000000",
+     "fee": "78630500000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:57:07"
+    }
+   ],
+   "before": "1799685309749996708",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "readRepeat": {
+   "id": "readRepeat",
+   "who": "holder",
+   "fn": "decide",
+   "args": [
+    "D7"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xc044942fe44f8d13b1c26e6ad2bd7d682d3944cfeceaf6c7ba094f9779ac120d",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"complaint\": \"D7\", \"outcome\": \"repeat\", \"mask\": \"AAAAPAA\", \"fp\": \"d9a65b43a33a02cc\", \"why\": \"\", \"reverse_hijack\": false, \"repeat_of\": \"D4\", \"status\": \"final\", \"appeal_by\": 0, \"explained\": \"this page text was already decided for this name: nothing new to read; each bond goes back to its owner\"}",
+     "moved": "0",
+     "fee": "78801000000823",
+     "fee_quote": "100000000000010352",
+     "at": "01:58:18"
+    }
+   ],
+   "before": "3598409281749983250",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdraw_holder": {
+   "id": "withdraw_holder",
+   "who": "holder",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xb43aaaea1865682a41e66a63c00442783bb8236dbbda7b3f927bc586b068b95a",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0x0663044d88c695e4f0f5762eafa7e8dd8542bf01\", \"withdrawn\": \"1800000000000000000\", \"credit\": \"0\"}",
+     "moved": "1800000000000000000",
+     "fee": "126305500001058",
+     "fee_quote": "100000000000010352",
+     "at": "01:59:27"
+    }
+   ],
+   "before": "3598330480749982427",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdraw_critic": {
+   "id": "withdraw_critic",
+   "who": "critic",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xfe7fd57172e15e22c18907319cb4071e810ae2a4d7f018bb5dc0196a2ba8ce76",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0x4af741de5565e8f10769112881a1f0d838541109\", \"withdrawn\": \"600000000000000000\", \"credit\": \"0\"}",
+     "moved": "600000000000000000",
+     "fee": "126305500000823",
+     "fee_quote": "100000000000010352",
+     "at": "02:00:11"
+    }
+   ],
+   "before": "1599606679249995885",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdraw_family": {
+   "id": "withdraw_family",
+   "who": "family",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xd11c6e36aaf7b1060924f3a9b219ff08180e415506cdeab60970c0e76c72456e",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0xf3fa3b1f054fa2e75e01f45cb1cc672b7cd41d0e\", \"withdrawn\": \"200000000000000000\", \"credit\": \"0\"}",
+     "moved": "200000000000000000",
+     "fee": "126305500000823",
+     "fee_quote": "100000000000010352",
+     "at": "02:00:57"
+    }
+   ],
+   "before": "1799921369499999177",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdraw_outlet": {
+   "id": "withdraw_outlet",
+   "who": "outlet",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xa4463bc87a1b11f3936f2cd53d73822df0f5231faee84f18b913d9849894b4cb",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] this address holds no credit",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "02:01:51"
+    }
+   ],
+   "before": "1399637630499996473",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdraw_stranger": {
+   "id": "withdraw_stranger",
+   "who": "stranger",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xf45768fb27af9c61bcbd9d266c7190756919e563b2d52f867237f14063de0298",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] this address holds no credit",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "02:02:29"
+    }
+   ],
+   "before": "999668762499997061",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  }
+ },
+ "views": {
+  "complaintOutlet": {
+   "fn": "complaint",
+   "args": [
+    "D3"
+   ],
+   "at": "01:58:18",
+   "out": {
+    "complaint": "D3",
+    "complainant": "0x0663044d88c695e4f0f5762eafa7e8dd8542bf01",
+    "registrant": "0xf3f1678e2724cca041f223a44b471bda8ee29eb5",
+    "domain": "lumarro-outlet.example",
+    "mark": "Lumarro",
+    "business": "bicycle lights and lamps",
+    "url": "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lumarro-outlet.example/index.html",
+    "source": "archive",
+    "bond": "200000000000000000",
+    "response_bond": "200000000000000000",
+    "window": 1500,
+    "filed_at": 1795742380,
+    "respond_by": 1795743880,
+    "responded": true,
+    "responded_at": 1795742720,
+    "status": "final",
+    "outcome": "bad_faith",
+    "mask": "APAAAAA",
+    "fp": "4d8454dee4c7b157",
+    "why": "",
+    "reverse_hijack": false,
+    "repeat_of": "",
+    "decided_at": 1795742884,
+    "appeal_by": 1795744384,
+    "appellant": "respondent",
+    "appeal_bond": "400000000000000000",
+    "appeal_mask": "APAAAAA",
+    "appeal_fp": "4d8454dee4c7b157",
+    "appeal_why": "",
+    "appeal_outcome": "bad_faith",
+    "final_outcome": "bad_faith",
+    "transfer_ordered": true,
+    "to_complainant": "800000000000000000",
+    "to_respondent": "0",
+    "final_at": 1795743165,
+    "now": 1795744698,
+    "can_respond": false,
+    "can_decide": false,
+    "can_appeal": false,
+    "can_finalize": false,
+    "appealable_by": "",
+    "statement": "The page poses as our own customer centre and asks our customers for their passwords.",
+    "response": "We are an independent support service for Lumarro owners and we have never claimed to be Lumarro.",
+    "appeal": "Read the page again: it is an independent support service and never says it is Lumarro."
+   }
+  },
+  "domainOutlet": {
+   "fn": "domain",
+   "args": [
+    "lumarro-outlet.example"
+   ],
+   "at": "01:58:18",
+   "out": {
+    "domain": "lumarro-outlet.example",
+    "open": "",
+    "transfer_ordered_in": "D3",
+    "total": 1,
+    "rows": [
+     {
+      "complaint": "D3",
+      "complainant": "0x0663044d88c695e4f0f5762eafa7e8dd8542bf01",
+      "registrant": "0xf3f1678e2724cca041f223a44b471bda8ee29eb5",
+      "domain": "lumarro-outlet.example",
+      "mark": "Lumarro",
+      "business": "bicycle lights and lamps",
+      "url": "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lumarro-outlet.example/index.html",
+      "source": "archive",
+      "bond": "200000000000000000",
+      "response_bond": "200000000000000000",
+      "window": 1500,
+      "filed_at": 1795742380,
+      "respond_by": 1795743880,
+      "responded": true,
+      "responded_at": 1795742720,
+      "status": "final",
+      "outcome": "bad_faith",
+      "mask": "APAAAAA",
+      "fp": "4d8454dee4c7b157",
+      "why": "",
+      "reverse_hijack": false,
+      "repeat_of": "",
+      "decided_at": 1795742884,
+      "appeal_by": 1795744384,
+      "appellant": "respondent",
+      "appeal_bond": "400000000000000000",
+      "appeal_mask": "APAAAAA",
+      "appeal_fp": "4d8454dee4c7b157",
+      "appeal_why": "",
+      "appeal_outcome": "bad_faith",
+      "final_outcome": "bad_faith",
+      "transfer_ordered": true,
+      "to_complainant": "800000000000000000",
+      "to_respondent": "0",
+      "final_at": 1795743165,
+      "now": 1795744701,
+      "can_respond": false,
+      "can_decide": false,
+      "can_appeal": false,
+      "can_finalize": false,
+      "appealable_by": ""
+     }
+    ],
+    "now": 1795744701
+   }
+  },
+  "domainHonest": {
+   "fn": "domain",
+   "args": [
+    "honest-lumarro.example"
+   ],
+   "at": "01:58:22",
+   "out": {
+    "domain": "honest-lumarro.example",
+    "open": "",
+    "transfer_ordered_in": "",
+    "total": 2,
+    "rows": [
+     {
+      "complaint": "D4",
+      "complainant": "0x0663044d88c695e4f0f5762eafa7e8dd8542bf01",
+      "registrant": "0x4af741de5565e8f10769112881a1f0d838541109",
+      "domain": "honest-lumarro.example",
+      "mark": "Lumarro",
+      "business": "bicycle lights and lamps",
+      "url": "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/honest-lumarro.example/index.html",
+      "source": "archive",
+      "bond": "200000000000000000",
+      "response_bond": "200000000000000000",
+      "window": 1500,
+      "filed_at": 1795742424,
+      "respond_by": 1795743924,
+      "responded": true,
+      "responded_at": 1795742759,
+      "status": "final",
+      "outcome": "denied",
+      "mask": "AAAAPAA",
+      "fp": "d9a65b43a33a02cc",
+      "why": "",
+      "reverse_hijack": true,
+      "repeat_of": "",
+      "decided_at": 1795742947,
+      "appeal_by": 1795744447,
+      "appellant": "",
+      "appeal_bond": "0",
+      "appeal_mask": "",
+      "appeal_fp": "",
+      "appeal_why": "",
+      "appeal_outcome": "",
+      "final_outcome": "denied",
+      "transfer_ordered": false,
+      "to_complainant": "0",
+      "to_respondent": "400000000000000000",
+      "final_at": 1795744469,
+      "now": 1795744705,
+      "can_respond": false,
+      "can_decide": false,
+      "can_appeal": false,
+      "can_finalize": false,
+      "appealable_by": ""
+     },
+     {
+      "complaint": "D7",
+      "complainant": "0x0663044d88c695e4f0f5762eafa7e8dd8542bf01",
+      "registrant": "0x4af741de5565e8f10769112881a1f0d838541109",
+      "domain": "honest-lumarro.example",
+      "mark": "Lumarro",
+      "business": "bicycle lights and lamps",
+      "url": "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/honest-lumarro.example/index.html",
+      "source": "archive",
+      "bond": "200000000000000000",
+      "response_bond": "200000000000000000",
+      "window": 1500,
+      "filed_at": 1795744552,
+      "respond_by": 1795746052,
+      "responded": true,
+      "responded_at": 1795744590,
+      "status": "final",
+      "outcome": "repeat",
+      "mask": "AAAAPAA",
+      "fp": "d9a65b43a33a02cc",
+      "why": "",
+      "reverse_hijack": false,
+      "repeat_of": "D4",
+      "decided_at": 1795744629,
+      "appeal_by": 0,
+      "appellant": "",
+      "appeal_bond": "0",
+      "appeal_mask": "",
+      "appeal_fp": "",
+      "appeal_why": "",
+      "appeal_outcome": "",
+      "final_outcome": "repeat",
+      "transfer_ordered": false,
+      "to_complainant": "200000000000000000",
+      "to_respondent": "200000000000000000",
+      "final_at": 1795744629,
+      "now": 1795744705,
+      "can_respond": false,
+      "can_decide": false,
+      "can_appeal": false,
+      "can_finalize": false,
+      "appealable_by": ""
+     }
+    ],
+    "now": 1795744705
+   }
+  },
+  "byHolder": {
+   "fn": "complaints_by",
+   "args": [
+    "0x0663044D88C695e4f0f5762eAFA7e8Dd8542bf01",
+    0,
+    20
+   ],
+   "at": "01:58:25",
+   "out": {
+    "list": "by",
+    "total": 7,
+    "offset": 0,
+    "limit": 20,
+    "rows": [
+     {
+      "complaint": "D1",
+      "complainant": "0x0663044d88c695e4f0f5762eafa7e8dd8542bf01",
+      "registrant": "0x69973455b68a40d847fc52f72a56ad3ff7a1ef16",
+      "domain": "lumarro-store.example",
+      "mark": "Lumarro",
+      "business": "bicycle lights and lamps",
+      "url": "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lumarro-store.example/index.html",
+      "source": "archive",
+      "bond": "200000000000000000",
+      "response_bond": "0",
+      "window": 900,
+      "filed_at": 1795742293,
+      "respond_by": 1795743193,
+      "responded": false,
+      "responded_at": 0,
+      "status": "final",
+      "outcome": "bad_faith",
+      "mask": "PAAAAAA",
+      "fp": "6afd054520642762",
+      "why": "",
+      "reverse_hijack": false,
+      "repeat_of": "",
+      "decided_at": 1795743254,
+      "appeal_by": 1795744154,
+      "appellant": "",
+      "appeal_bond": "0",
+      "appeal_mask": "",
+      "appeal_fp": "",
+      "appeal_why": "",
+      "appeal_outcome": "",
+      "final_outcome": "bad_faith",
+      "transfer_ordered": true,
+      "to_complainant": "200000000000000000",
+      "to_respondent": "0",
+      "final_at": 1795744515,
+      "now": 1795744708,
+      "can_respond": false,
+      "can_decide": false,
+      "can_appeal": false,
+      "can_finalize": false,
+      "appealable_by": ""
+     },
+     {
+      "complaint": "D2",
+      "complainant": "0x0663044d88c695e4f0f5762eafa7e8dd8542bf01",
+      "registrant": "0x69973455b68a40d847fc52f72a56ad3ff7a1ef16",
+      "domain": "lumarro-gone.example",
+      "mark": "Lumarro",
+      "business": "bicycle lights and lamps",
+      "url": "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lumarro-gone.example/index.html",
+      "source": "archive",
+      "bond": "200000000000000000",
+      "response_bond": "0",
+      "window": 900,
+      "filed_at": 1795742342,
+      "respond_by": 1795743242,
+      "responded": false,
+      "responded_at": 0,
+      "status": "final",
+      "outcome": "unreadable",
+      "mask": "-------",
+      "fp": "",
+      "why": "status",
+      "reverse_hijack": false,
+      "repeat_of": "",
+      "decided_at": 1795743321,
+      "appeal_by": 0,
+      "appellant": "",
+      "appeal_bond": "0",
+      "appeal_mask": "",
+      "appeal_fp": "",
+      "appeal_why": "",
+      "appeal_outcome": "",
+      "final_outcome": "unreadable",
+      "transfer_ordered": false,
+      "to_complainant": "200000000000000000",
+      "to_respondent": "0",
+      "final_at": 1795743321,
+      "now": 1795744708,
+      "can_respond": false,
+      "can_decide": false,
+      "can_appeal": false,
+      "can_finalize": false,
+      "appealable_by": ""
+     },
+     {
+      "complaint": "D3",
+      "complainant": "0x0663044d88c695e4f0f5762eafa7e8dd8542bf01",
+      "registrant": "0xf3f1678e2724cca041f223a44b471bda8ee29eb5",
+      "domain": "lumarro-outlet.example",
+      "mark": "Lumarro",
+      "business": "bicycle lights and lamps",
+      "url": "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lumarro-outlet.example/index.html",
+      "source": "archive",
+      "bond": "200000000000000000",
+      "response_bond": "200000000000000000",
+      "window": 1500,
+      "filed_at": 1795742380,
+      "respond_by": 1795743880,
+      "responded": true,
+      "responded_at": 1795742720,
+      "status": "final",
+      "outcome": "bad_faith",
+      "mask": "APAAAAA",
+      "fp": "4d8454dee4c7b157",
+      "why": "",
+      "reverse_hijack": false,
+      "repeat_of": "",
+      "decided_at": 1795742884,
+      "appeal_by": 1795744384,
+      "appellant": "respondent",
+      "appeal_bond": "400000000000000000",
+      "appeal_mask": "APAAAAA",
+      "appeal_fp": "4d8454dee4c7b157",
+      "appeal_why": "",
+      "appeal_outcome": "bad_faith",
+      "final_outcome": "bad_faith",
+      "transfer_ordered": true,
+      "to_complainant": "800000000000000000",
+      "to_respondent": "0",
+      "final_at": 1795743165,
+      "now": 1795744708,
+      "can_respond": false,
+      "can_decide": false,
+      "can_appeal": false,
+      "can_finalize": false,
+      "appealable_by": ""
+     },
+     {
+      "complaint": "D4",
+      "complainant": "0x0663044d88c695e4f0f5762eafa7e8dd8542bf01",
+      "registrant": "0x4af741de5565e8f10769112881a1f0d838541109",
+      "domain": "honest-lumarro.example",
+      "mark": "Lumarro",
+      "business": "bicycle lights and lamps",
+      "url": "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/honest-lumarro.example/index.html",
+      "source": "archive",
+      "bond": "200000000000000000",
+      "response_bond": "200000000000000000",
+      "window": 1500,
+      "filed_at": 1795742424,
+      "respond_by": 1795743924,
+      "responded": true,
+      "responded_at": 1795742759,
+      "status": "final",
+      "outcome": "denied",
+      "mask": "AAAAPAA",
+      "fp": "d9a65b43a33a02cc",
+      "why": "",
+      "reverse_hijack": true,
+      "repeat_of": "",
+      "decided_at": 1795742947,
+      "appeal_by": 1795744447,
+      "appellant": "",
+      "appeal_bond": "0",
+      "appeal_mask": "",
+      "appeal_fp": "",
+      "appeal_why": "",
+      "appeal_outcome": "",
+      "final_outcome": "denied",
+      "transfer_ordered": false,
+      "to_complainant": "0",
+      "to_respondent": "400000000000000000",
+      "final_at": 1795744469,
+      "now": 1795744708,
+      "can_respond": false,
+      "can_decide": false,
+      "can_appeal": false,
+      "can_finalize": false,
+      "appealable_by": ""
+     },
+     {
+      "complaint": "D5",
+      "complainant": "0x0663044d88c695e4f0f5762eafa7e8dd8542bf01",
+      "registrant": "0xf3fa3b1f054fa2e75e01f45cb1cc672b7cd41d0e",
+      "domain": "lu-marro.example",
+      "mark": "Lumarro",
+      "business": "bicycle lights and lamps",
+      "url": "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lu-marro.example/index.html",
+      "source": "archive",
+      "bond": "200000000000000000",
+      "response_bond": "200000000000000000",
+      "window": 1500,
+      "filed_at": 1795742466,
+      "respond_by": 1795743966,
+      "responded": true,
+      "responded_at": 1795742797,
+      "status": "final",
+      "outcome": "unclear",
+      "mask": "PAAAAAP",
+      "fp": "fca1978502b77d83",
+      "why": "",
+      "reverse_hijack": false,
+      "repeat_of": "",
+      "decided_at": 1795743002,
+      "appeal_by": 0,
+      "appellant": "",
+      "appeal_bond": "0",
+      "appeal_mask": "",
+      "appeal_fp": "",
+      "appeal_why": "",
+      "appeal_outcome": "",
+      "final_outcome": "unclear",
+      "transfer_ordered": false,
+      "to_complainant": "200000000000000000",
+      "to_respondent": "200000000000000000",
+      "final_at": 1795743002,
+      "now": 1795744708,
+      "can_respond": false,
+      "can_decide": false,
+      "can_appeal": false,
+      "can_finalize": false,
+      "appealable_by": ""
+     },
+     {
+      "complaint": "D6",
+      "complainant": "0x0663044d88c695e4f0f5762eafa7e8dd8542bf01",
+      "registrant": "0x69973455b68a40d847fc52f72a56ad3ff7a1ef16",
+      "domain": "lumarro-lights.example",
+      "mark": "Lumarro",
+      "business": "bicycle lights and lamps",
+      "url": "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/lumarro-lights.example/index.html",
+      "source": "archive",
+      "bond": "200000000000000000",
+      "response_bond": "0",
+      "window": 900,
+      "filed_at": 1795742506,
+      "respond_by": 1795743406,
+      "responded": false,
+      "responded_at": 0,
+      "status": "withdrawn",
+      "outcome": "",
+      "mask": "",
+      "fp": "",
+      "why": "",
+      "reverse_hijack": false,
+      "repeat_of": "",
+      "decided_at": 0,
+      "appeal_by": 0,
+      "appellant": "",
+      "appeal_bond": "0",
+      "appeal_mask": "",
+      "appeal_fp": "",
+      "appeal_why": "",
+      "appeal_outcome": "",
+      "final_outcome": "",
+      "transfer_ordered": false,
+      "to_complainant": "200000000000000000",
+      "to_respondent": "0",
+      "final_at": 1795742592,
+      "now": 1795744708,
+      "can_respond": false,
+      "can_decide": false,
+      "can_appeal": false,
+      "can_finalize": false,
+      "appealable_by": ""
+     },
+     {
+      "complaint": "D7",
+      "complainant": "0x0663044d88c695e4f0f5762eafa7e8dd8542bf01",
+      "registrant": "0x4af741de5565e8f10769112881a1f0d838541109",
+      "domain": "honest-lumarro.example",
+      "mark": "Lumarro",
+      "business": "bicycle lights and lamps",
+      "url": "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/honest-lumarro.example/index.html",
+      "source": "archive",
+      "bond": "200000000000000000",
+      "response_bond": "200000000000000000",
+      "window": 1500,
+      "filed_at": 1795744552,
+      "respond_by": 1795746052,
+      "responded": true,
+      "responded_at": 1795744590,
+      "status": "final",
+      "outcome": "repeat",
+      "mask": "AAAAPAA",
+      "fp": "d9a65b43a33a02cc",
+      "why": "",
+      "reverse_hijack": false,
+      "repeat_of": "D4",
+      "decided_at": 1795744629,
+      "appeal_by": 0,
+      "appellant": "",
+      "appeal_bond": "0",
+      "appeal_mask": "",
+      "appeal_fp": "",
+      "appeal_why": "",
+      "appeal_outcome": "",
+      "final_outcome": "repeat",
+      "transfer_ordered": false,
+      "to_complainant": "200000000000000000",
+      "to_respondent": "200000000000000000",
+      "final_at": 1795744629,
+      "now": 1795744708,
+      "can_respond": false,
+      "can_decide": false,
+      "can_appeal": false,
+      "can_finalize": false,
+      "appealable_by": ""
+     }
+    ],
+    "now": 1795744708
+   }
+  },
+  "stats": {
+   "fn": "stats",
+   "args": [],
+   "at": "01:58:29",
+   "out": {
+    "complaints": 7,
+    "bad_faith": 2,
+    "denied": 1,
+    "reverse_hijack": 1,
+    "unclear": 1,
+    "unreadable": 1,
+    "repeat": 1,
+    "withdrawn": 1,
+    "appeals": 1,
+    "appeals_upheld": 1,
+    "refused_payments": 5,
+    "bonds_held": "0",
+    "credit": "2600000000000000000",
+    "deposited": "400000000000000000",
+    "withdrawn_credit": "0",
+    "returned": "701000000000000000",
+    "balance_owed": "2600000000000000000",
+    "archive_prefix": "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/"
+   }
+  },
+  "rules": {
+   "fn": "rules",
+   "args": [],
+   "at": "01:58:32",
+   "out": {
+    "standard": {
+     "sale": "Does the PAGE offer the domain name itself for sale, rent or transfer, or invite offers for it?",
+     "pose": "Does the PAGE present itself as the MARK holder's own site, or as run or authorised by the MARK holder?",
+     "divert": "Does the PAGE sell, advertise or link to goods or services of the MARK holder's kind from anyone other than the MARK holder?",
+     "parked": "Is the PAGE a parked or placeholder page made up mainly of advertising links?",
+     "critic": "Is the PAGE criticism, commentary, review or fan material about the MARK holder or its goods, offered without selling anything?",
+     "business": "Is the PAGE the site of a working business that offers its own goods or services, other than the domain name, in a line of business different from the MARK holder's?",
+     "personal": "Is the PAGE the personal site of an individual or a family about their own life or work, such as a diary, a portfolio or a family page, and neither a business nor about the MARK holder?"
+    },
+    "bad_faith_factors": [
+     "sale",
+     "pose",
+     "divert",
+     "parked"
+    ],
+    "legitimate_uses": [
+     "critic",
+     "business",
+     "personal"
+    ],
+    "answers": "Answer each question with exactly one word. present means the PAGE plainly shows it. absent means the PAGE plainly does not. unclear means the PAGE does not let you decide.",
+    "letters": {
+     "P": "present in both orders",
+     "A": "absent in both orders",
+     "U": "anything else, an unreadable answer included",
+     "-": "the page could not be judged"
+    },
+    "mask": "seven letters in the order sale, pose, divert, parked, critic, business, personal",
+    "outcomes": {
+     "bad_faith": "some bad-faith factor P, and every legitimate use A",
+     "denied": "no bad-faith factor P or U; reverse_hijack when a legitimate use is P as well",
+     "unclear": "anything else",
+     "unreadable": "the page answered 4xx, read as nothing, or ran past 6000 characters of visible text",
+     "repeat": "the same page text (fingerprint) was already decided for this name"
+    },
+    "askings": "two, inside one consensus block: the blocks COMPLAINT, the statements, PAGE with the questions sale, pose, divert, parked, critic, business, personal; then every block and every question in the exact reverse",
+    "compared": "the whole value, mask, fp and why, by exact equality; every validator fetches the page and makes both askings itself, disagrees if its own rerun raises, agrees with a failed leader only to fail the same way, and never with a model failure",
+    "not_asked": "the model reads the name, the mark, the line of business, the statements and the page text: no address, no amount, no id and no clock",
+    "page": "fetched once by every validator itself; a failed fetch or a 5xx stores nothing; a 4xx, a page that reads as nothing, or more than 6000 characters of visible text is unreadable; the first 128000 bytes are read as UTF-8, every tag removed and script and style text dropped, whitespace collapsed; fp is the first 16 hex characters of the sha256 of that text",
+    "where": "the page is read at the disputed name (https://<name>/ or https://www.<name>/) or under the archive prefix this register was deployed with, followed by the name: https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/",
+    "money": {
+     "file_complaint": "payable, no model: the value is the complaint bond",
+     "respond": "payable, no model: the registrant stakes the same bond",
+     "bad_faith": "both bonds to the complainant's credit; the name is recorded as transfer ordered",
+     "denied": "both bonds to the registrant's credit",
+     "unclear": "each bond back to its owner's credit",
+     "unreadable": "each bond back to its owner's credit",
+     "repeat": "each bond back to its owner's credit",
+     "appeal": "2 times the complaint bond, from the appellant's credit; to the other side when the second reading agrees with the first, back when it does not",
+     "withdraw_complaint": "before any response, the bond back to the complainant",
+     "refusals": "a refused payable call returns everything it sent in the same transaction; every other refused call raises and took nothing",
+     "balance": "the contract holds exactly every bond not yet final and all credit"
+    },
+    "who": {
+     "file_complaint": "anyone; the sender is the complainant and names the registrant's address",
+     "respond": "the named registrant, once, inside the window",
+     "withdraw_complaint": "the complainant, before any response",
+     "decide": "the complainant or the registrant, once the registrant responded or the window closed",
+     "appeal": "the losing side, once, inside the appeal window: the registrant after bad faith, the complainant after denied",
+     "finalize": "the complainant or the registrant, once the appeal window closed",
+     "deposit": "anyone, to its own credit",
+     "withdraw": "anyone, its own credit"
+    },
+    "transfer": "the contract cannot move a real domain name: transfer ordered is a record a registrar, a registry or a court may act on, bound to the complainant's address",
+    "sizes": {
+     "bond_atto": [
+      "10000000000000000",
+      "100000000000000000000"
+     ],
+     "appeal_times": 2,
+     "window_seconds": [
+      600,
+      2592000
+     ],
+     "domain_chars": 80,
+     "mark_chars": [
+      3,
+      40
+     ],
+     "business_chars": [
+      3,
+      80
+     ],
+     "statement_chars": 400,
+     "reply_chars": [
+      20,
+      400
+     ],
+     "page_chars": 6000,
+     "rows_per_page": 20
+    },
+    "untrusted": "every field and statement is printable ASCII on one line; the complaint, the statements and the page text are fenced (< and > replaced, never deleted) and placed between delimiter lines tagged with the start of the sha256 of their own fenced text, under labels the contract writes, and the prompt says before the blocks that all of them are untrusted"
+   }
+  }
+ },
+ "order": [
+  "deploy",
+  "fileLow",
+  "fileNoMark",
+  "D_store",
+  "D_gone",
+  "D_outlet",
+  "D_honest",
+  "D_lu",
+  "D_lights",
+  "decideStoreEarly",
+  "withdrawLights",
+  "strangerResponds",
+  "outletHalf",
+  "outletResponds",
+  "criticResponds",
+  "familyResponds",
+  "strangerDecides",
+  "readOutlet",
+  "readHonest",
+  "readLu",
+  "holderAppeals",
+  "outletDeposits",
+  "outletAppeals",
+  "fileOrdered",
+  "readStore",
+  "readGone",
+  "finalizeHonestEarly",
+  "finalizeHonest",
+  "finalizeStore",
+  "D_repeat",
+  "criticRespondsAgain",
+  "readRepeat",
+  "withdraw_holder",
+  "withdraw_critic",
+  "withdraw_family",
+  "withdraw_outlet",
+  "withdraw_stranger"
+ ],
+ "ids": {
+  "store": "D1",
+  "store_by": 1795743193,
+  "gone": "D2",
+  "gone_by": 1795743242,
+  "outlet": "D3",
+  "outlet_by": 1795743880,
+  "honest": "D4",
+  "honest_by": 1795743924,
+  "lu": "D5",
+  "lu_by": 1795743966,
+  "lights": "D6",
+  "lights_by": 1795743406,
+  "repeat": "D7"
+ },
+ "source_sha256": "05b550caa432609a99bd4b60ca1c03af171934fd7e8ddf61f1efcf348cabf27f",
+ "commit": "112d0157b6dbfb1795f31b0732913f5d05610a5e",
+ "repo": "hossein6191/squatter",
+ "prefix": "https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/",
+ "accounts": {
+  "holder": "0x0663044D88C695e4f0f5762eAFA7e8Dd8542bf01",
+  "outlet": "0xf3f1678e2724CCA041f223A44b471BDA8ee29eB5",
+  "critic": "0x4aF741De5565e8f10769112881a1f0D838541109",
+  "family": "0xf3fA3B1F054fa2E75E01F45cb1cc672B7cD41D0e",
+  "stranger": "0xAF05ACbb2ed9DA67660a12931594e012e5BE470F",
+  "seller": "0x69973455b68A40d847fC52F72a56aD3fF7a1ef16"
+ },
+ "funded": {
+  "holder": "5000000000000000000",
+  "outlet": "2000000000000000000",
+  "critic": "2000000000000000000",
+  "family": "2000000000000000000",
+  "stranger": "1000000000000000000"
+ },
+ "start": {
+  "holder": "5000000000000000000",
+  "outlet": "2000000000000000000",
+  "critic": "2000000000000000000",
+  "family": "2000000000000000000",
+  "stranger": "1000000000000000000"
+ },
+ "started": "2026-11-27T01:15:55.671Z",
+ "contract": "0x0Fe321E1ad7f24e416c26452DFa5Cb56e2b7316a",
+ "code": {
+  "address": "0x0Fe321E1ad7f24e416c26452DFa5Cb56e2b7316a",
+  "bytes": 65150,
+  "sha256": "05b550caa432609a99bd4b60ca1c03af171934fd7e8ddf61f1efcf348cabf27f",
+  "file_bytes": 65150,
+  "file_sha256": "05b550caa432609a99bd4b60ca1c03af171934fd7e8ddf61f1efcf348cabf27f",
+  "identical": true
+ },
+ "end": {
+  "holder": "5398204175249981369",
+  "outlet": "1399559002499995650",
+  "critic": "2199480373749995062",
+  "family": "1999795063999998354",
+  "stranger": "999590134499996238"
+ },
+ "ended": "2026-11-27T02:02:31.462Z",
+ "money": {
+  "holder": {
+   "moved": "400000000000000000",
+   "fees": "1795824750018631",
+   "net": "398204175249981369"
+  },
+  "outlet": {
+   "moved": "-600000000000000000",
+   "fees": "440997500004350",
+   "net": "-600440997500004350"
+  },
+  "critic": {
+   "moved": "200000000000000000",
+   "fees": "519626250004938",
+   "net": "199480373749995062"
+  },
+  "family": {
+   "moved": "0",
+   "fees": "204936000001646",
+   "net": "-204936000001646"
+  },
+  "stranger": {
+   "moved": "0",
+   "fees": "409865500003762",
+   "net": "-409865500003762"
+  }
+ },
+ "checks": {
+  "pass": 49,
+  "fail": 0
+ }
+}

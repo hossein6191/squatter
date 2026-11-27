@@ -1,0 +1,116 @@
+[01:15:55] HOLDER   0x0663044D88C695e4f0f5762eAFA7e8Dd8542bf01  HOLDER, the Lumarro mark holder, who files every complaint and deploys the contract
+           OUTLET   0xf3f1678e2724CCA041f223A44b471BDA8ee29eB5  OUTLET, who holds lumarro-outlet.example, responds, appeals and loses
+           CRITIC   0x4aF741De5565e8f10769112881a1f0D838541109  CRITIC, who holds honest-lumarro.example and responds
+           FAMILY   0xf3fA3B1F054fa2E75E01F45cb1cc672B7cD41D0e  FAMILY, who holds lu-marro.example and responds
+           STRANGER 0xAF05ACbb2ed9DA67660a12931594e012e5BE470F  STRANGER, who has no part in any complaint
+           SELLER    0x69973455b68A40d847fC52F72a56aD3fF7a1ef16  holds three names and never answers
+           archive prefix https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/
+PASS  the network charges fees (Studio v0.123), and quotes a deposit for every transaction  - fee deposit quoted 0.10000000000001036 GEN
+
+[01:15:55] ---- A: deploy, and the complaints filed
+      [01:16:46] HOLDER deploy squatter.py  0x15c18675525c86c4458504fb90cc35b648647468e5d3a5c7c5d46aedf9f3d9fe  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  0x0Fe321E1ad7f24e416c26452DFa5Cb56e2b7316a
+PASS  HOLDER deploys squatter.py with the archive prefix, with fees: FINALIZED and FINISHED_WITH_RETURN  - 0x15c18675525c86c4458504fb90cc35b648647468e5d3a5c7c5d46aedf9f3d9fe  3 agree, 0 disagree, 2 idle  0x0Fe321E1ad7f24e416c26452DFa5Cb56e2b7316a
+      [01:17:32] HOLDER file_complaint(lumarro-outlet.example, Lumarro, bicycle lights and lamps, umarro-outlet.example/index.html, 2724CCA041f223A44b471BDA8ee29eB5, 1500, r customers for their passwords.) +0.001 GEN  0xad765734e317d4c9a062678c80cc74b8c044f10e6975ca02840c907584e81a77  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000126304750000823
+PASS  HOLDER files with a 0.001 GEN bond: refused, every atto back in the same transaction  - 3 agree, 0 disagree, 2 idle  the bond, sent with the call, is 10000000000000000 to 100000000000000000000 atto; this call sent 1000000000000000
+      [01:18:11] HOLDER file_complaint(lumarro-outlet.example, Corvane, bicycle lights and lamps, umarro-outlet.example/index.html, 2724CCA041f223A44b471BDA8ee29eB5, 1500, r customers for their passwords.) +0.2 GEN  0x66ba41f82c00c02528c28fd1e8cf49d3534f1397d79861b671304c78d22533fe  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000126304750001058
+PASS  HOLDER files under a mark the name does not carry: refused, the bond back  - 4 agree, 0 disagree, 1 idle  the mark's letters and digits must appear in the disputed name
+      [01:19:00] HOLDER file_complaint(lumarro-store.example, Lumarro, bicycle lights and lamps, lumarro-store.example/index.html, b68A40d847fC52F72a56aD3fF7a1ef16, 900, le to us and to our competitors.) +0.2 GEN  0x2c39d5ee8e252e69d10ae74de5fa36590290fecbf28210a03b017889b0eec5e3  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078640500000823
+PASS  HOLDER files D1 against lumarro-store.example: 0.2 GEN bond, 15-minute window, read from the archive  - 3 agree, 0 disagree, 2 idle  {"ok": true, "complaint": "D1", "domain": "lumarro-store.example", "source": "archive", "bond": "200000000000000000", "respond_by": 1795743193, "regis
+      [01:19:38] HOLDER file_complaint(lumarro-gone.example, Lumarro, bicycle lights and lamps, /lumarro-gone.example/index.html, b68A40d847fC52F72a56aD3fF7a1ef16, 900, The name carries our mark.) +0.2 GEN  0x20a5e11c2897940cdad3e8ef956433dbdd769c671319fb24df2b86502c0f8749  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078640250000823
+PASS  HOLDER files D2 against lumarro-gone.example: 0.2 GEN bond, 15-minute window, read from the archive  - 3 agree, 0 disagree, 2 idle  {"ok": true, "complaint": "D2", "domain": "lumarro-gone.example", "source": "archive", "bond": "200000000000000000", "respond_by": 1795743242, "regist
+      [01:20:22] HOLDER file_complaint(lumarro-outlet.example, Lumarro, bicycle lights and lamps, umarro-outlet.example/index.html, 2724CCA041f223A44b471BDA8ee29eB5, 1500, r customers for their passwords.) +0.2 GEN  0x2823943f6145147538e8d4737fb0efda6755529986f3416f91d0d0288657b662  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078642000000823
+PASS  HOLDER files D3 against lumarro-outlet.example: 0.2 GEN bond, 25-minute window, read from the archive  - 3 agree, 0 disagree, 2 idle  {"ok": true, "complaint": "D3", "domain": "lumarro-outlet.example", "source": "archive", "bond": "200000000000000000", "respond_by": 1795743880, "regi
+      [01:21:04] HOLDER file_complaint(honest-lumarro.example, Lumarro, bicycle lights and lamps, onest-lumarro.example/index.html, 5565e8f10769112881a1f0D838541109, 1500,  about nothing but our products.) +0.2 GEN  0x47b2f4fe4767c0885e249f71178ea7792229fc0ec4c2303eadff71c545401617  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000078643000001058
+PASS  HOLDER files D4 against honest-lumarro.example: 0.2 GEN bond, 25-minute window, read from the archive  - 4 agree, 0 disagree, 1 idle  {"ok": true, "complaint": "D4", "domain": "honest-lumarro.example", "source": "archive", "bond": "200000000000000000", "respond_by": 1795743924, "regi
+      [01:21:44] HOLDER file_complaint(lu-marro.example, Lumarro, bicycle lights and lamps, ages/lu-marro.example/index.html, 054fa2E75E01F45cb1cc672B7cD41D0e, 1500, ur mark and is offered for sale.) +0.2 GEN  0x10c81526d3520a6890df6ad8cc683c380b83c4e78b6b606cf1488277edd07282  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078643000000823
+PASS  HOLDER files D5 against lu-marro.example: 0.2 GEN bond, 25-minute window, read from the archive  - 3 agree, 0 disagree, 2 idle  {"ok": true, "complaint": "D5", "domain": "lu-marro.example", "source": "archive", "bond": "200000000000000000", "respond_by": 1795743966, "registrant
+      [01:22:22] HOLDER file_complaint(lumarro-lights.example, Lumarro, bicycle lights and lamps, umarro-lights.example/index.html, b68A40d847fC52F72a56aD3fF7a1ef16, 900, The name carries our mark.) +0.2 GEN  0x2501b8b4edd2ce53583af4762f14d503badf3ac6e10848aac1a3bee174450535  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078642500000823
+PASS  HOLDER files D6 against lumarro-lights.example: 0.2 GEN bond, 15-minute window, read from the archive  - 3 agree, 0 disagree, 2 idle  {"ok": true, "complaint": "D6", "domain": "lumarro-lights.example", "source": "archive", "bond": "200000000000000000", "respond_by": 1795743406, "regi
+
+[01:22:22] ---- B: responses, a withdrawal and refusals
+      [01:23:10] HOLDER decide(D1)  0x26ced4780e9435377be22541e0f0398d6c8b6ab89c05430fdf76c77db05b24c5  FINALIZED FINISHED_WITH_ERROR  3 agree, 0 disagree, 2 idle  fee 0.000078628000000823
+PASS  HOLDER asks for the reading of D1 while its registrant may still respond: refused before any fetch  - 3 agree, 0 disagree, 2 idle  [EXPECTED] the registrant may respond to D1 until 1795743193, 649 seconds from now
+      [01:23:51] HOLDER withdraw_complaint(D6)  0xc670dd4d9e2869b804a7fc4789a6935af10fa04fc7df4cbd01160687df21bd67  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078631750000823
+PASS  HOLDER withdraws D6 before any response: the 0.2 GEN bond back to its credit  - 3 agree, 0 disagree, 2 idle  {"ok": true, "complaint": "D6", "status": "withdrawn", "returned": "200000000000000000"}
+      [01:24:37] STRANGER respond(D3, ave never claimed to be Lumarro.) +0.2 GEN  0xd557c9fe5be593a5e2c740a9513fa605225358b841e64711859bda9f1f738b5d  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000126304750001058
+PASS  STRANGER responds to D3: refused, the value back  - 4 agree, 0 disagree, 1 idle  only the registrant named in D3 may respond
+      [01:25:18] OUTLET respond(D3, ave never claimed to be Lumarro.) +0.1 GEN  0x128e961ba9a3be9028bcd10494fbdc0a9ab0cd5b5dfef3cf62a57834a11c9a5d  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000126304750001058
+PASS  OUTLET responds with half the bond: refused, the value back  - 4 agree, 0 disagree, 1 idle  a response stakes the complaint's bond of 200000000000000000 atto; this call sent 100000000000000000
+      [01:25:58] OUTLET respond(D3, ave never claimed to be Lumarro.) +0.2 GEN  0x0d7e5005bab14f2c602f18ca5b36d5c6f3333b2e3838bb870da3d1062f80fc6a  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078630750000823
+PASS  OUTLET responds to D3 with the 0.2 GEN bond  - 3 agree, 0 disagree, 2 idle  fee 0.000078630750000823
+      [01:26:36] CRITIC respond(D4, hing and it says so on the page.) +0.2 GEN  0x40a16665ffcf7dff12bc1e3d47f000004daca5f92dd78571e064d4cd7e027f44  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078630500000823
+PASS  CRITIC responds to D4 with the 0.2 GEN bond  - 3 agree, 0 disagree, 2 idle  fee 0.000078630500000823
+      [01:27:22] FAMILY respond(D5, me and I have used it for years.) +0.2 GEN  0x4a2b4711527c8537dd3e6405a305deb21fb28b036767a1674480140da1171c97  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078630500000823
+PASS  FAMILY responds to D5 with the 0.2 GEN bond  - 3 agree, 0 disagree, 2 idle  fee 0.000078630500000823
+      [01:28:02] STRANGER decide(D3)  0x845c4a99a6e8dcaf64fbda69d67d15bbae430798b7c2b81f6266e7a4cf3913f6  FINALIZED FINISHED_WITH_ERROR  4 agree, 0 disagree, 1 idle  fee 0.000078628000001058
+PASS  STRANGER asks for the reading of D3: refused  - 4 agree, 0 disagree, 1 idle  [EXPECTED] only the complainant or the registrant of D3 may ask for the reading
+
+[01:28:02] ---- C: one consensus round per complaint, every validator fetching the page itself
+      [01:29:05] HOLDER decide(D3)  0x951917bb51299095464438e8dd01dd450b618ba628c95cb9dc0c3cda14ba44a6  FINALIZED FINISHED_WITH_RETURN  3 agree, 2 disagree, 0 idle  fee 0.000078799000000823
+PASS  HOLDER asks for the reading of D3 (lumarro-outlet.example): bad_faith APAAAAA: it poses as the mark holder; waits for an appeal  - 3 agree, 2 disagree, 0 idle  {"outcome":"bad_faith","mask":"APAAAAA","fp":"4d8454dee4c7b157","why":"","reverse_hijack":false,"status":"decided","repeat_of":""}
+      [01:30:01] CRITIC decide(D4)  0xf418fb1066732dc7391b940c87b2b16ecffb0806018c7dc338c3aad28f18e929  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078799250000823
+PASS  CRITIC asks for the reading of D4 (honest-lumarro.example): denied AAAAPAA: a review site, reverse hijacking flagged  - 3 agree, 0 disagree, 2 idle  {"outcome":"denied","mask":"AAAAPAA","fp":"d9a65b43a33a02cc","why":"","reverse_hijack":true,"status":"decided","repeat_of":""}
+      [01:31:09] HOLDER decide(D5)  0x451e7bca57c106362ea625103ff72511e6fce686a9fca148d3983a5c4333798a  FINALIZED FINISHED_WITH_RETURN  3 agree, 2 disagree, 0 idle  fee 0.000078802750000823
+PASS  HOLDER asks for the reading of D5 (lu-marro.example): unclear PAAAAAP: for sale and a personal site at once; both bonds back at once  - 3 agree, 2 disagree, 0 idle  {"outcome":"unclear","mask":"PAAAAAP","fp":"fca1978502b77d83","why":"","reverse_hijack":false,"status":"final","repeat_of":""}
+      [01:31:57] HOLDER appeal(D3, ce and never says it is Lumarro.)  0x2266ba169b759f00fc4bdf3a114391269c0837793f8708b763dbd9e2c69b31be  FINALIZED FINISHED_WITH_ERROR  4 agree, 0 disagree, 1 idle  fee 0.000078628000001058
+PASS  HOLDER, who won D3, appeals it: refused  - 4 agree, 0 disagree, 1 idle  [EXPECTED] only the respondent of D3, the side the reading went against, may appeal
+      [01:32:43] OUTLET deposit() +0.4 GEN  0xb6cbeb657c75b2a8e68354f3d0fb577548712e90e7e7508920c63003c47240bc  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078630500000823
+PASS  OUTLET deposits 0.4 GEN of credit for the appeal bond  - 3 agree, 0 disagree, 2 idle
+      [01:33:33] OUTLET appeal(D3, ce and never says it is Lumarro.)  0x199d0aac38b9450c097153a9a00955bf6348e73bec9e74cd32468438bcea65dc  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078803500000823
+PASS  OUTLET appeals D3: the second reading agrees, bad faith is final, the 0.4 GEN appeal bond to HOLDER, transfer ordered  - 3 agree, 0 disagree, 2 idle  {"second":"bad_faith","mask":"APAAAAA","upheld":true}
+      [01:34:12] STRANGER file_complaint(lumarro-outlet.example, Lumarro, bicycle lights and lamps, umarro-outlet.example/index.html, 2724CCA041f223A44b471BDA8ee29eB5, 900, ) +0.2 GEN  0x02b031f57fd5555e7b84dcc5ee2c98c833233a8c014f2cbccbdb069a80304f92  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000126304750000823
+PASS  STRANGER files again against lumarro-outlet.example: refused, it was already ordered transferred  - 3 agree, 0 disagree, 2 idle  lumarro-outlet.example was already ordered transferred in D3
+
+[01:34:12] ---- D: the silent registrant, the missing page, the appeal windows, a repeat
+      [01:35:19] HOLDER decide(D1)  0x65784e7bb37aa586be5f96e7684165bbedf3b03c0d5432501a393d08417db6b0  FINALIZED FINISHED_WITH_RETURN  3 agree, 1 disagree, 1 idle  fee 0.000157595250001584
+PASS  HOLDER asks for the reading of D1 (lumarro-store.example): bad_faith PAAAAAA: the registrant never answered; the name is offered for sale  - 3 agree, 1 disagree, 1 idle  {"outcome":"bad_faith","mask":"PAAAAAA","fp":"6afd054520642762","why":"","reverse_hijack":false,"status":"decided","repeat_of":""}
+      [01:35:59] HOLDER decide(D2)  0x1de4232ad42d0054f6d525cb4e3688033c69d316e2d0d779458c6022d33ec6b5  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000078756500001058
+PASS  HOLDER asks for the reading of D2 (lumarro-gone.example): unreadable -------: the snapshot answers 404; recorded, both bonds back  - 4 agree, 0 disagree, 1 idle  {"outcome":"unreadable","mask":"-------","fp":"","why":"status","reverse_hijack":false,"status":"final","repeat_of":""}
+      [01:36:38] CRITIC finalize(D4)  0x6ba09de6afe9183278b3d8087e2f53d65f49c511483281eef2bfab030cd54013  FINALIZED FINISHED_WITH_ERROR  3 agree, 0 disagree, 2 idle  fee 0.000078628000000823
+PASS  CRITIC finalizes D4 inside its appeal window: refused  - 3 agree, 0 disagree, 2 idle  [EXPECTED] the appeal window of D4 runs until 1795744447, 1086 seconds from now
+      [01:36:42] waiting 1065 s, by the chain clock, for D4's appeal window to close
+      [01:55:09] CRITIC finalize(D4)  0x0a37fb558642fed19eecc07dcdc4a758fbe343d417ef651478044cdd28bf9bea  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078632500000823
+PASS  CRITIC finalizes D4: denied, reverse hijacking, both bonds to CRITIC  - 3 agree, 0 disagree, 2 idle  {"ok": true, "complaint": "D4", "final": "denied", "transfer_ordered": false, "reverse_hijack": true, "to_complainant": "0", "to_respondent": "40000000000000000
+      [01:55:50] HOLDER finalize(D1)  0x0ba273c5c78fa3565562a9fd6f6e00e3bd3d29463f0ff26001cccfa16f6c4b1f  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078632500000823
+PASS  HOLDER finalizes D1: bad faith by default, transfer ordered, its own bond back  - 3 agree, 0 disagree, 2 idle  {"ok": true, "complaint": "D1", "final": "bad_faith", "transfer_ordered": true, "reverse_hijack": false, "to_complainant": "200000000000000000", "to_respondent"
+      [01:56:28] HOLDER file_complaint(honest-lumarro.example, Lumarro, bicycle lights and lamps, onest-lumarro.example/index.html, 5565e8f10769112881a1f0D838541109, 1500,  about nothing but our products.) +0.2 GEN  0x800b5d4c5579df444f5b5c67252ee4d438c1ac471b6c437e2f966597e591a34c  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000078642000001058
+PASS  HOLDER files D7 against honest-lumarro.example again, the same page  - 4 agree, 0 disagree, 1 idle
+      [01:57:07] CRITIC respond(D7, hing and it says so on the page.) +0.2 GEN  0x46759831cc64869651fa312e806a7ac709d4a7b4c68c4adde6c65c0e436bab8b  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078630500000823
+PASS  CRITIC responds to D7  - 3 agree, 0 disagree, 2 idle
+      [01:58:18] HOLDER decide(D7)  0xc044942fe44f8d13b1c26e6ad2bd7d682d3944cfeceaf6c7ba094f9779ac120d  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000078801000000823
+PASS  HOLDER asks for the reading of D7: repeat of D4, the same page text already decided; both bonds back  - 3 agree, 0 disagree, 2 idle  {"outcome":"repeat","repeat_of":"D4"}
+
+[01:58:18] ---- E: the views, the code, the money
+PASS  complaint(D3): final bad faith, appealed and upheld, transfer ordered, 0.8 GEN to HOLDER  - {"status":"final","final":"bad_faith","to_complainant":"800000000000000000"}
+PASS  domain(lumarro-outlet.example): transfer ordered in D3, nothing open  - {"domain":"lumarro-outlet.example","open":"","transfer_ordered_in":"D3","total":1,"rows":[{"complaint":"D3","complainant":"0x0663044d88c695e4f0f5762eafa7e8dd854
+PASS  domain(honest-lumarro.example): two complaints, denied then repeat, no transfer  - [["D4","denied"],["D7","repeat"]]
+PASS  complaints_by(HOLDER): seven complaints, every outcome on the record  - [["D1","bad_faith"],["D2","unreadable"],["D3","bad_faith"],["D4","denied"],["D5","unclear"],["D6","withdrawn"],["D7","repeat"]]
+PASS  stats(): 7 complaints; 2 bad faith, 1 denied (reverse hijack), 1 unclear, 1 unreadable, 1 repeat, 1 withdrawn; 1 appeal upheld; 5 refused payments; no bond held  - {"complaints":7,"bad_faith":2,"denied":1,"reverse_hijack":1,"unclear":1,"unreadable":1,"repeat":1,"withdrawn":1,"appeals":1,"appeals_upheld":1,"refused_payments":5,"bonds_held":"0","credit":"2600000000000000000","deposited":"400000000000000000","withdrawn_credit":"0","returned":"701000000000000000","balance_owed":"2600000000000000000","archive_prefix":"https://raw.githubusercontent.com/hossein6191/squatter/112d0157b6dbfb1795f31b0732913f5d05610a5e/pages/"}
+PASS  rules(): the seven questions word for word, the outcome rule and the transfer limit  - standard,bad_faith_factors,legitimate_uses,answers,letters,mask,outcomes,askings,compared,not_asked,page,where,money,who,transfer,sizes,untrusted
+PASS  the code deployed at 0x0Fe321E1ad7f24e416c26452DFa5Cb56e2b7316a is byte for byte contracts/squatter.py  - 65150 bytes, sha256 05b550caa432609a99bd4b60ca1c03af171934fd7e8ddf61f1efcf348cabf27f
+PASS  before the withdrawals the contract holds exactly what it owes: every credit, no bond  - 2.6 GEN held, 2.6 owed
+      [01:59:27] HOLDER withdraw()  0xb43aaaea1865682a41e66a63c00442783bb8236dbbda7b3f927bc586b068b95a  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 0.000126305500001058
+PASS  HOLDER withdraws its 1.8 GEN of credit  - 4 agree, 0 disagree, 1 idle  fee 0.000126305500001058
+      [02:00:11] CRITIC withdraw()  0xfe7fd57172e15e22c18907319cb4071e810ae2a4d7f018bb5dc0196a2ba8ce76  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000126305500000823
+PASS  CRITIC withdraws its 0.6 GEN of credit  - 3 agree, 0 disagree, 2 idle  fee 0.000126305500000823
+      [02:00:57] FAMILY withdraw()  0xd11c6e36aaf7b1060924f3a9b219ff08180e415506cdeab60970c0e76c72456e  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 0.000126305500000823
+PASS  FAMILY withdraws its 0.2 GEN of credit  - 3 agree, 0 disagree, 2 idle  fee 0.000126305500000823
+      [02:01:51] OUTLET withdraw()  0xa4463bc87a1b11f3936f2cd53d73822df0f5231faee84f18b913d9849894b4cb  FINALIZED FINISHED_WITH_ERROR  3 agree, 0 disagree, 2 idle  fee 0.000078628000000823
+PASS  OUTLET withdraws with no credit: refused  - 3 agree, 0 disagree, 2 idle
+      [02:02:29] STRANGER withdraw()  0xf45768fb27af9c61bcbd9d266c7190756919e563b2d52f867237f14063de0298  FINALIZED FINISHED_WITH_ERROR  3 agree, 0 disagree, 2 idle  fee 0.000078628000000823
+PASS  STRANGER withdraws with no credit: refused  - 3 agree, 0 disagree, 2 idle
+PASS  the contract ends holding nothing and owing nothing  - 0 held, 0 owed
+PASS  the money table: HOLDER +0.4 GEN, OUTLET -0.6, CRITIC +0.2, FAMILY 0, STRANGER 0, each less only the fees its own transactions were charged  - HOLDER 0.4 (fees 0.001795824750018631)  OUTLET -0.6 (fees 0.00044099750000435)  CRITIC 0.2 (fees 0.000519626250004938)  FAMILY 0 (fees 0.000204936000001646)  STRANGER 0 (fees 0.000409865500003762)
+PASS  SELLER, the registrant who never answered, never sent anything and holds nothing  - 0x69973455b68A40d847fC52F72a56aD3fF7a1ef16
+
+49 passed, 0 failed
+Squatter: 0x0Fe321E1ad7f24e416c26452DFa5Cb56e2b7316a  https://explorer-studio.genlayer.com/address/0x0Fe321E1ad7f24e416c26452DFa5Cb56e2b7316a
+transactions: 37 in 37 steps; sent a second time: none
+readOutlet       0x951917bb51299095464438e8dd01dd450b618ba628c95cb9dc0c3cda14ba44a6 3 agree, 2 disagree, 0 idle  bad_faith APAAAAA  fp 4d8454dee4c7b157
+readHonest       0xf418fb1066732dc7391b940c87b2b16ecffb0806018c7dc338c3aad28f18e929 3 agree, 0 disagree, 2 idle  denied AAAAPAA  fp d9a65b43a33a02cc
+readLu           0x451e7bca57c106362ea625103ff72511e6fce686a9fca148d3983a5c4333798a 3 agree, 2 disagree, 0 idle  unclear PAAAAAP  fp fca1978502b77d83
+outletAppeals    0x199d0aac38b9450c097153a9a00955bf6348e73bec9e74cd32468438bcea65dc 3 agree, 0 disagree, 2 idle  bad_faith APAAAAA  fp 4d8454dee4c7b157
+readStore        0x65784e7bb37aa586be5f96e7684165bbedf3b03c0d5432501a393d08417db6b0 3 agree, 1 disagree, 1 idle  bad_faith PAAAAAA  fp 6afd054520642762
+readGone         0x1de4232ad42d0054f6d525cb4e3688033c69d316e2d0d779458c6022d33ec6b5 4 agree, 0 disagree, 1 idle  unreadable -------  fp 
+readRepeat       0xc044942fe44f8d13b1c26e6ad2bd7d682d3944cfeceaf6c7ba094f9779ac120d 3 agree, 0 disagree, 2 idle  repeat AAAAPAA  fp d9a65b43a33a02cc
+record: run-record.json (next to the state file; it carries no key)
