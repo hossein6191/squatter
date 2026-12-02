@@ -197,6 +197,8 @@ The answers are compared exactly, and the bonds move only on the agreed reading.
 |---|---|
 | `contracts/squatter.py` | the contract, GenVM v0.4 |
 | `pages/` | six fictional sites (all `.example`), one per factor or combination, pinned to a commit |
+| `pages/demo/` | twenty-four more fictional sites for the site's demo register |
+| `web/` | the site (Next.js), its demo bot and its unit tests |
 | `tests/test_pure.py` | the offline suite: a stub of the v0.4 runtime and a simulator that gives every node its own web and model |
 | `tests/MUTATIONS.md` | 160 defences removed one by one, and the test that caught each |
 | `tools/mutate.py` | generates that table, and refuses to write it if any mutant survives |
@@ -302,6 +304,71 @@ Three readings were carried by a majority, not unanimously: D3 and D5 at 3 agree
 1. The agreeing majority's value is what was stored; the dissenters only voted. Exact equality on all seven
 letters is strict, and these votes show it working: the dissenting nodes read some factor differently, and
 their reading was not stored.
+
+## The site
+
+`web/` is the site: one browser window, with every complaint printed as a WHOIS record and stamped
+**TRANSFER ORDERED**, **COMPLAINT DENIED** or **REVERSE HIJACKING**. It reads the demo register below and signs with
+the visitor's own wallet (EIP-6963, GenLayer Studio, chain 61999), with the fee quoted by `estimateTransactionFees`
+on every write. A transaction counts as done when it is FINALIZED and its execution result is named.
+
+- **Home**: the problem, the explainer and the register's live counts.
+- **Try it**, path A: you are the mark holder. Pick an unused demo name, file with your own bond and words; the
+  named registrant is the demo bot, which stays silent unless you ask it to respond, and appeals a bad-faith
+  reading when you ask. You decide, watch the appeal window, and finalize.
+- **Try it**, path B: you are the registrant. The demo holder files on an unused name, naming your address, with
+  a 12-minute window; you respond with the bond, decide, and appeal if the reading goes against you.
+- **A complaint**: the record, the seven factors in words with their P/A/U letters, the computed outcome and the
+  published rule, both statements, who got what, the page fingerprint, and each role's buttons with countdowns on
+  the chain clock. Every wait says what is happening, how long, whether you must act, whether you can leave, and
+  where the money is.
+- **A domain**, **my complaints** (filed by me, filed against me, and my credit), and **the standard**
+  (`rules()` word for word).
+
+"Transfer ordered" is an on-chain record. Nothing here moves a real domain name.
+
+The demo bot runs on the site's server from one secret, `DEMO_KEY`, from which it derives four accounts: the
+Lumarro mark holder and three registrants. It signs only fixed words on demo names, never anything a visitor
+typed, is rate-limited, and tops itself up from Studio's faucet. `GET /api/demo/status` says whether it is
+online and how many demo names are left.
+
+```bash
+cd web
+npm ci
+npm run test:site        # the pure helpers: outcome rule, waiting lines, roles, the bot's rulebook, fees
+npm run typecheck && npm run lint
+npm run build
+DEMO_KEY=0x... npm start
+```
+
+On Vercel the Root Directory is `web` and the one environment variable is `DEMO_KEY`.
+
+On 2 December 2026 both paths were run through the built site against the demo register, with two throwaway
+visitor accounts and fees on every transaction; every transaction below is FINALIZED and FINISHED_WITH_RETURN:
+
+| path | step | tx | votes (a/d/i) | result |
+|---|---|---|---|---|
+| A | visitor files on `lumarro-support.example`, 0.1 GEN | [0x1e37e452…](https://explorer-studio.genlayer.com/tx/0x1e37e452555917d0d24409f870b7d6d08f19869152b3d4ffa078f91f391523f6) | 4/0/1 | D1 filed, naming the demo registrant |
+| A | demo registrant responds (site's bot) | [0x4797c3a6…](https://explorer-studio.genlayer.com/tx/0x4797c3a680ce024c6db1cb0a1ef1a5df046b69a9d29ca6a8e605ecd0f443b182) | 4/0/1 | answered, 0.1 GEN staked |
+| A | visitor decides | [0x70de0669…](https://explorer-studio.genlayer.com/tx/0x70de0669b74f908541bf97711b7ba49b3848d2c63649efb94c844d15e03395ad) | 3/1/1 | **bad_faith** `APAAAAA` |
+| A | demo registrant appeals (site's bot, after its deposit) | [0x7acea794…](https://explorer-studio.genlayer.com/tx/0x7acea7944a44ae4088fbeddcff49a03cadaf6cc37b171b8f3d29474bfb3c772b) | 3/0/2 | second reading `APAAAAA` agrees: final, **transfer ordered** |
+| B | demo holder files against a visitor on `lumarro-truth.example` | [0xc9cacb58…](https://explorer-studio.genlayer.com/tx/0xc9cacb5851c66fc163b916a24b91ff523ede07e51b92bd30c869d8e7fd7dc5e7) | 3/0/2 | D2 filed, 12-minute window |
+| B | the visitor responds, 0.1 GEN | [0x73538524…](https://explorer-studio.genlayer.com/tx/0x73538524a36ee89ac8450acca4b218a069d6e50d73a5c7bee664998feb03cb6f) | 3/0/2 | answered |
+
+## Demo register
+
+A name can be decided only once on a register: a transfer ordered closes it, and a page already decided comes back
+as `repeat`. Every demo name on the evidence register is used up, so the site uses a second register.
+
+**Demo register:** [`0x05D131fc3a618C01Ce0682468c210448599028DE`](https://explorer-studio.genlayer.com/address/0x05D131fc3a618C01Ce0682468c210448599028DE),
+deployed in [0x4297e504…](https://explorer-studio.genlayer.com/tx/0x4297e5042f7451b373243c35f581c75ad4faec5bf965f7a1798459d7953f7546)
+(FINALIZED, FINISHED_WITH_RETURN, with fees). It is the same code: read back with `gen_getContractCode`, it is
+byte for byte `contracts/squatter.py` (65,150 bytes, sha256
+`05b550caa432609a99bd4b60ca1c03af171934fd7e8ddf61f1efcf348cabf27f`, the same as the evidence register). Only the
+archive prefix differs: it reads `pages/demo/` at a newer commit,
+`https://raw.githubusercontent.com/hossein6191/squatter/6e96f02be6443fe74cc86ba14b9cf7d09f03c859/pages/demo/`,
+so visitors have 24 unused names: eight bad-faith pages, eight legitimate ones and eight unclear ones.
+`web/tools/deploy-demo-register.mjs` deployed it and checked the code.
 
 ## Licence
 

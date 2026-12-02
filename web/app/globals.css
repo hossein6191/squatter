@@ -1,0 +1,250 @@
+@import "tailwindcss";
+
+/* Squatter: the whole site is one browser window on a desktop. A tab strip and an address bar carry the
+   route; the bookmarks bar is the navigation. Inside, every complaint is a WHOIS record printed in
+   monospace, with a registry stamp across it: TRANSFER ORDERED in red, COMPLAINT DENIED in green, REVERSE
+   HIJACKING in violet. Figtree to read, Chivo Mono for every registry field, Saira Stencil for the stamps. */
+
+@theme {
+  --color-desk: #aab3bf;
+  --color-desk-2: #9ca6b3;
+  --color-chrome: #dde1e6;
+  --color-chrome-2: #eceff2;
+  --color-page: #fcfcfa;
+  --color-card: #f0f2f4;
+  --color-card-2: #ffffff;
+  --color-whois: #f5f6ef;
+  --color-rule: #d2d7dd;
+  --color-ink: #1b1f24;
+  --color-ink-2: #49515b;
+  --color-ink-3: #737b85;
+  --color-link: #0b57d0;
+  --color-link-wash: #e3ecfb;
+  --color-ok: #137a43;
+  --color-ok-wash: #dcf1e4;
+  --color-no: #b3261e;
+  --color-no-wash: #fbe1de;
+  --color-violet: #6a2bb0;
+  --color-violet-wash: #eee4fa;
+  --color-amber: #935600;
+  --color-amber-wash: #fbecd0;
+
+  --font-body: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-chivo), ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --font-stencil: var(--font-saira), Impact, sans-serif;
+}
+
+html {
+  background: var(--color-desk);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  overflow-x: hidden;
+  min-height: 100vh;
+  /* the desktop: a faint diagonal weave under a soft top light */
+  background-color: var(--color-desk);
+  background-image:
+    radial-gradient(ellipse at 50% -10%, rgba(255, 255, 255, 0.45), transparent 55%),
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.05) 0 2px, transparent 2px 9px),
+    repeating-linear-gradient(-45deg, rgba(0, 0, 0, 0.035) 0 2px, transparent 2px 9px);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-feature-settings: "zero" 1;
+}
+.stencil {
+  font-family: var(--font-stencil);
+  letter-spacing: 0.04em;
+}
+.head {
+  font-weight: 800;
+  letter-spacing: -0.015em;
+}
+.smallcaps {
+  font-size: 0.72rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.link {
+  color: var(--color-link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.link:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* the browser window */
+.window {
+  background: var(--color-page);
+  border-radius: 12px;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.6) inset,
+    0 24px 60px -18px rgba(20, 30, 45, 0.45),
+    0 2px 6px rgba(20, 30, 45, 0.18);
+  overflow: hidden;
+}
+.omnibox {
+  background: var(--color-card-2);
+  border: 1px solid var(--color-rule);
+  border-radius: 999px;
+}
+
+/* a menu sheet or dialog */
+.sheet {
+  background: var(--color-card-2);
+  border: 1px solid var(--color-rule);
+  border-radius: 10px;
+  box-shadow: 0 12px 32px -12px rgba(20, 30, 45, 0.35);
+}
+.panel {
+  background: var(--color-card-2);
+  border: 1px solid var(--color-rule);
+  border-radius: 10px;
+}
+
+/* the WHOIS record */
+.whois {
+  position: relative;
+  background-color: var(--color-whois);
+  background-image: repeating-linear-gradient(to bottom, transparent 0 27px, rgba(27, 31, 36, 0.045) 27px 28px);
+  border: 1px solid #d9dccb;
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  line-height: 28px;
+}
+.whois-key {
+  color: var(--color-ink-3);
+}
+
+/* the registry stamp */
+.stamp {
+  display: inline-block;
+  font-family: var(--font-stencil);
+  letter-spacing: 0.06em;
+  border: 3px solid currentColor;
+  outline: 1.5px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 4px;
+  padding: 2px 12px;
+  line-height: 1.25;
+  opacity: 0.88;
+  mix-blend-mode: multiply;
+  transform: rotate(-7deg);
+  background: radial-gradient(circle at 30% 40%, transparent 0 60%, rgba(255, 255, 255, 0.25) 61% 63%, transparent 64%);
+  white-space: nowrap;
+}
+.stamp-transfer {
+  color: var(--color-no);
+}
+.stamp-denied {
+  color: var(--color-ok);
+}
+.stamp-hijack {
+  color: var(--color-violet);
+}
+.stamp-unclear {
+  color: var(--color-amber);
+}
+.stamp-grey {
+  color: var(--color-ink-3);
+}
+.stamp-open {
+  color: var(--color-link);
+}
+
+/* buttons: browser pills */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  border-radius: 999px;
+  font-weight: 650;
+  font-size: 15px;
+  line-height: 1.2;
+  padding: 0.62rem 1.15rem;
+  border: 1px solid transparent;
+  transition:
+    background-color 0.12s,
+    box-shadow 0.12s;
+  cursor: pointer;
+  text-align: center;
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.btn:focus-visible {
+  outline: 3px solid var(--color-link-wash);
+  outline-offset: 1px;
+}
+.btn-sm {
+  font-size: 13.5px;
+  padding: 0.42rem 0.85rem;
+}
+.btn-block {
+  width: 100%;
+}
+.btn-primary {
+  background: var(--color-link);
+  color: #fff;
+}
+.btn-primary:hover:not(:disabled) {
+  background: #0842a0;
+  box-shadow: 0 2px 8px -2px rgba(11, 87, 208, 0.6);
+}
+.btn-danger {
+  background: var(--color-no);
+  color: #fff;
+}
+.btn-ok {
+  background: var(--color-ok);
+  color: #fff;
+}
+.btn-plain {
+  background: var(--color-card-2);
+  color: var(--color-ink);
+  border-color: var(--color-rule);
+}
+.btn-plain:hover:not(:disabled) {
+  background: var(--color-chrome-2);
+}
+
+input,
+textarea,
+select {
+  font: inherit;
+}
+.field {
+  width: 100%;
+  background: var(--color-card-2);
+  border: 1px solid var(--color-rule);
+  border-radius: 8px;
+  padding: 0.55rem 0.75rem;
+  color: var(--color-ink);
+}
+.field:focus {
+  outline: 2px solid var(--color-link);
+  outline-offset: -1px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pulse {
+    animation: pulse 1.6s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    50% {
+      opacity: 0.35;
+    }
+  }
+}
